@@ -1,0 +1,58 @@
+<!-- product_row.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="3dp"
+    android:background="@drawable/border"> <!-- Set background to the border drawable -->
+
+    <TextView
+        android:id="@+id/text_sr_no"
+        android:layout_width="25dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/text_product_name"
+        android:layout_width="50dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:padding="8dp"
+        android:text="Product Name" />
+
+    <TextView
+        android:id="@+id/text_quantity"
+        android:layout_width="1dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Qty"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/text_points"
+        android:layout_width="15dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Point"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/text_prices"
+        android:layout_width="15dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Price"
+        android:padding="8dp" />
+
+    <Button
+        android:id="@+id/button_delete"
+        android:layout_width="75dp"
+        android:layout_height="40dp"
+        android:backgroundTint="#F80606"
+        android:text="Del"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        android:typeface="serif" />
+
+</LinearLayout>

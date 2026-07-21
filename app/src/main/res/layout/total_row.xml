@@ -1,0 +1,50 @@
+<!-- product_row.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingTop="1dp"
+    android:paddingBottom="8dp"
+    android:background="@drawable/border_background_1"> <!-- Set background to the border drawable -->
+
+    <TextView
+        android:id="@+id/text_total_product"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:paddingTop="8dp"
+        android:text="Total Product:"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textDirection="firstStrongRtl"
+        android:textSize="15dp"
+        android:textStyle="bold|italic"
+        android:typeface="monospace" />
+
+    <TextView
+        android:id="@+id/text_total_Point"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:paddingTop="8dp"
+        android:textAlignment="center"
+        android:textColor="#B71C1C"
+        android:textSize="15dp"
+        android:textStyle="bold|italic"
+        android:typeface="monospace"
+        android:text="Total Point:" />
+
+    <TextView
+        android:id="@+id/text_total_price"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:paddingTop="8dp"
+        android:textAlignment="center"
+        android:textColor="#0C1EBF"
+        android:textSize="15dp"
+        android:textStyle="bold|italic"
+        android:typeface="monospace"
+        android:text="Total Price:" />
+
+</LinearLayout>
